@@ -11,15 +11,15 @@ The hopper is geometrically modeled as a combination of a upper conical **frustu
 * **Sloped Frustum Height ($h_{\text{frustum}}$):** $82 \text{ mm}$
 * **Dry Food Bulk Density ($\rho$):** $0.45 \text{ g/cm}^3$
 
-#### Cylinder Neck Volume ($V_{\text{cyl}}$)
+#### Cylinder Neck Volume 
 $$V_{\text{cyl}} = \pi \times r^2 \times h_{\text{neck}} = \pi \times 23^2 \times 15 \approx 24,929 \text{ mm}^3$$
 
-#### Conical Frustum Volume ($V_{\text{frustum}}$)
+#### Conical Frustum Volume 
 $$V_{\text{frustum}} = \frac{1}{3} \pi \times h_{\text{frustum}} \times (R^2 + Rr + r^2)$$
 
 $$V_{\text{frustum}} = \frac{1}{3} \pi \times 82 \times (65^2 + (65 \times 23) + 23^2) \approx 536,331 \text{ mm}^3$$
 
-#### Total Hopper Volume ($V_{\text{total}}$)
+#### Total Hopper Volume 
 $$V_{\text{total}} = V_{\text{cyl}} + V_{\text{frustum}} = 24,929 + 536,331 = 561,260 \text{ mm}^3 \approx 561 \text{ cm}^3$$
 
 #### Total Food Mass in Hopper
@@ -34,10 +34,10 @@ The internal volume of a single food compartment is derived using a **trapezoida
 * **Trapezoid Height ($h_{\text{trap}}$):** $21.29 \text{ mm}$
 * **Shaft Length ($L$):** $50 \text{ mm}$
 
-#### Cross-Sectional Area ($A$)
+#### Cross-Sectional Area 
 $$A = \frac{a + b}{2} \times h_{\text{trap}} = \frac{12.433 + 45.847}{2} \times 21.29 \approx 619.95 \text{ mm}^2$$
 
-#### Individual Compartment Volume ($V_{\text{comp}}$)
+#### Individual Compartment Volume
 $$V_{\text{comp}} = A \times L = 619.95 \times 50 = 30,997.5 \text{ mm}^3 \approx 31 \text{ cm}^3$$
 
 #### Food Mass Per Serving (Single Core Rotation Index)
