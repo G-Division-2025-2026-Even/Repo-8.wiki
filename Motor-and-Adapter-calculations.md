@@ -106,40 +106,6 @@ While mechanical payload capacities dictate physical dimensions, system power re
   Sum of all downstream microelectronics, sensor logic, and 5V dynamic actuator loads:
   $$I_{5\text{V}} = 1.2 \text{ A} + 0.24 \text{ A} + 0.20 \text{ A} + 0.015 \text{ A} = 1.655 \text{ A}$$
 
----
-
-### C. Adapter Selection & Power Over-Provisioning
-To account for transient inductive spikes, inrush startup currents, and motor-stall conditions, a **50% safety headroom margin** ($1.5\times$ scaling factor) is enforced.
-
-#### 12 V Rail Requirements
-$$I_{\text{design\_12V}} = 0.5 \text{ A} \times 1.5 = 0.75 \text{ A}$$
-* *Standard Rating Choice:* **12 V, 2 A Minimum** (**12 V, 3 A Recommended** for complete thermal headroom).
-
-#### 5 V Rail Requirements
-$$I_{\text{design\_5V}} = 1.655 \text{ A} \times 1.5 \approx 2.48 \text{ A}$$
-* *Standard Rating Choice:* **5 V, 3 A Regulated Step-Down Converter**.
-
----
-
-## 10.1.4 Power System Summary
-
-| Component Component | Nominal Voltage | Design Operating Current | Total Peak Power Allocation |
-| :--- | :---: | :---: | :---: |
-| 100 RPM DC Motor | 12 V | 0.50 A | 6.0 W |
-| 28BYJ-48 Stepper Motor | 5 V | 0.24 A | 1.2 W |
-| MG995 High-Torque Servo | 5 V | 1.20 A | 6.0 W |
-| ESP32 Logic + HC-SR04 | 5 V | 0.215 A | 1.075 W |
-| **System Total** | — | — | **$\approx$ 14.3 W** |
-
----
-
-## 5. Deployment Recommendation
-
-For a robust and resilient implementation, configure your power distribution network around the following hardware specifications:
-
-1. **Main Wall Power Adapter:** A single **12 V, 3 A DC barrel-jack adapter** supplying the primary high-voltage bus.
-2. **Downstream Voltage Regulation:** A high-efficiency **5 V, 3 A synchronous Buck Converter** tied directly to the 12V bus to smoothly drive the ESP32, HC-SR04 sensor, 28BYJ-48 stepper, and the high-transient MG995 servo motor.
-
 
 
 ## 10.2 Adapter selection and power calculations
