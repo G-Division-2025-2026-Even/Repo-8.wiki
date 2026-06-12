@@ -195,6 +195,6 @@ Choose:
 
 ## Final recommendation
 
-For your pet feeder with **5 compartments (14 g each)**, a practical and robust power solution is:
+For our pet feeder with **5 compartments (14 g each)**, a practical and robust power solution is:
 * **One 12 V, 3 A DC adapter**
 * **One 5 V buck converter** rated for at least 3 A to power the MG995 servo, 28BYJ-48 stepper, ESP32, and ultrasonic sensor.
