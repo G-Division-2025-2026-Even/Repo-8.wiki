@@ -193,7 +193,7 @@ Choose:
 
 ---
 
-## Final recommendation
+## Final summary
 
 For our pet feeder with **5 compartments (14 g each)**, a practical and robust power solution is:
 * **One 12 V, 3 A DC adapter**
